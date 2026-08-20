@@ -1,0 +1,1 @@
+Read CLAUDE.md first. Then read the most recent files in journals/. Inspect git status and the current project tree. Summarize: current project state, completed work, unresolved QA issues, changed files, and the single best next task. Do not modify implementation files during this command.

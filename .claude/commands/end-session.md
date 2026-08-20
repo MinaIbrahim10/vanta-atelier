@@ -1,0 +1,1 @@
+Review the current session and git diff/status. Update today's journal with completed work, files changed, decisions, QA performed, issues fixed, remaining issues, and next step. Update CLAUDE.md only for persistent project facts or decisions. Never erase historical journal entries.
